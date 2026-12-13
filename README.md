@@ -33,4 +33,4 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sowpnil-roy&hide_border=true&background=03040f&ring=ffd88a&fire=ffd88a&currStreakLabel=ffd88a&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=8a85c9" alt="Streak" />
 </p>
 
-<p align="center"><sub>Fun fact: I am always funny ✦ Made in Bangladesh</sub></p>
+<p align="center"><sub>Fun fact: I am always funny </sub></p>
