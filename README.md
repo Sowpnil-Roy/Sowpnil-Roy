@@ -16,23 +16,6 @@
   <img src="https://komarev.com/ghpvc/?username=sowpnil-roy&label=Visitors&color=7c6bd6&style=flat-square" alt="Profile views" />
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="33%"><sub>CURRENT ORBIT</sub><br/><b>Cryptography &amp; Encryption</b></td>
-    <td align="center" width="33%"><sub>NEXT DESTINATION</sub><br/><b>Learning Cryptography</b></td>
-    <td align="center" width="33%"><sub>ASK ME ABOUT</sub><br/><b>Android Studio, UI/UX, Graphic Design</b></td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sowpnil-roy&show_icons=true&hide_border=true&bg_color=03040f&title_color=ffd88a&icon_color=c4b5fd&text_color=b8b5e6" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sowpnil-roy&layout=compact&hide_border=true&bg_color=03040f&title_color=ffd88a&text_color=b8b5e6" height="165" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sowpnil-roy&hide_border=true&background=03040f&ring=ffd88a&fire=ffd88a&currStreakLabel=ffd88a&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=8a85c9" alt="Streak" />
-</p>
-
 <p align="center">
   <img src="profile/city-3d.svg" width="100%" alt="Sowpnil Roy's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily." />
 </p>
