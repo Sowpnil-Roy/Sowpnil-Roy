@@ -33,4 +33,12 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sowpnil-roy&hide_border=true&background=03040f&ring=ffd88a&fire=ffd88a&currStreakLabel=ffd88a&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=8a85c9" alt="Streak" />
 </p>
 
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="Sowpnil Roy's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily." />
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Sowpnil Roy's contribution graph and eats the food in them. Updated daily." />
+</p>
+
 <p align="center"><sub>Fun fact: I am always funny </sub></p>
