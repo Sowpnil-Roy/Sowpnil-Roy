@@ -1,0 +1,29 @@
+name: Update visitor count
+
+on:
+  schedule:
+    - cron: "*/30 * * * *" # every 30 minutes
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/visitors.yml", "scripts/visitors.py"]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Visitor pill
+        run: python3 scripts/visitors.py ${{ github.repository_owner }} assets/links/visitors.svg
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/links/visitors.svg
+          git commit -m "Update visitor count" || exit 0
+          git pull --rebase
+          git push
