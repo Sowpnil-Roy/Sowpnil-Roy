@@ -23,10 +23,8 @@
 </p>
 
 <p align="center">
-  <a href="https://sowpnil-roy.github.io/portfolio/">Portfolio</a> ·
-  <a href="https://scholar.google.com/citations?user=TS1I8cgAAAAJ">Google Scholar</a> ·
-  <a href="https://orcid.org/0009-0008-4547-5639">ORCID</a> ·
-  <a href="https://www.linkedin.com/in/sowpnil--roy/">LinkedIn</a>
+  <a href="https://scholar.google.com/citations?user=TS1I8cgAAAAJ"><img src="assets/links/portal-scholar.svg" alt="Google Scholar" /></a>
+  <a href="https://orcid.org/0009-0008-4547-5639"><img src="assets/links/portal-orcid.svg" alt="ORCID" /></a>
 </p>
 
 <p align="center">
